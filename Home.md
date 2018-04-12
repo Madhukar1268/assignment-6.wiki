@@ -36,3 +36,6 @@ Steps for Deploying application into cloud
 
 Screenshots
 ![](https://github.com/Madhukar1268/assignment-6/blob/master/Documentation/deploy.png)
+
+
+![](https://github.com/Madhukar1268/assignment-6/blob/master/Documentation/Screenshot%20(2).png)
