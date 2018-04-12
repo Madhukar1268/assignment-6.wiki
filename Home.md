@@ -33,3 +33,6 @@ Steps for Deploying application into cloud
 20.	Now push the application to the Heroku cloud using the URL created earlier by using the command git push --set-upstream <<URL created in Step 19>> master
 21.	Now we can check the application deployment in the heroku by logging into it using the credentials registered.
 22.	we can now run the application from the heroku by opening the application from the heroku cloud
+
+Screenshots
+![](https://github.com/Madhukar1268/assignment-6/blob/master/Documentation/deploy.png)
